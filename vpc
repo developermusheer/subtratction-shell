@@ -1,0 +1,6 @@
+{
+  resource = vpc
+  description = virtual private cloud
+  region = us-east-1
+  name = sample vpc
+}
